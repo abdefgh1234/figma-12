@@ -1,0 +1,248 @@
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 23px 150px;
+  border-bottom: 1px solid var(--color-neutral-100, #F5F5F5);
+}
+nav a {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  text-align: center;
+  text-decoration: none;
+  color: #737373;
+}
+nav .links {
+  display: flex;
+  align-items: center;
+  gap: 23px;
+}
+nav .links :hover {
+  color: black;
+}
+nav .login {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  text-align: center;
+  text-transform: capitalize;
+  padding: 11.5px 38px;
+  border: 1px solid #FFD67E;
+  border-radius: 100px;
+  background: none;
+}
+nav .signup {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  text-align: center;
+  text-transform: capitalize;
+  padding: 11.5px 38px;
+  border-radius: 100px;
+  background: #FFD67E;
+  border: none;
+}
+nav .navbtn {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+h1 {
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  text-align: center;
+  margin-top: 60px;
+}
+
+section {
+  padding: 48px 130px;
+  display: flex;
+  gap: 30px;
+}
+section p {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  color: #525252;
+}
+section h2 {
+  color: #000000;
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 150%;
+  letter-spacing: 0px;
+}
+section .firstimg img {
+  width: 650px;
+  height: 378px;
+  border-radius: 24px;
+}
+section .sectionimg2 img {
+  width: 710px;
+  height: 378px;
+  border-radius: 24px;
+}
+section .img3 img {
+  width: 710px;
+  height: 390px;
+  border-radius: 24px;
+}
+section .box {
+  padding: 29px 32px;
+  background: #FFF9ED;
+  border-radius: 18px;
+  height: 550px;
+}
+section .box h3 {
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 150%;
+  letter-spacing: 0%;
+}
+section .box h5 {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0px;
+}
+section .box .getintouch {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 20px;
+  border-radius: 100px;
+  border: none;
+  background: #FFD67E;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  text-align: center;
+  text-transform: capitalize;
+}
+section .box .info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+section .box4 {
+  padding: 24px 24px;
+  margin-top: 32px;
+  background: #FFF5DE;
+  border-radius: 26px;
+}
+section .box4 .boxtext {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+section .howtexts {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+footer {
+  background: black;
+  display: flex;
+  justify-content: space-between;
+  padding: 130px 100px;
+  align-items: center;
+}
+footer h1 {
+  color: white;
+  font-weight: 400;
+  font-size: 50px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  text-align: left;
+}
+footer span {
+  color: #FFD67E;
+}
+footer p {
+  color: #D4D4D4;
+}
+footer h6 {
+  color: #FFD67E;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 150%;
+  letter-spacing: 0px;
+}
+footer h4 {
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  text-align: right;
+  color: #FFD67E;
+}
+footer .input {
+  display: flex;
+  align-items: center;
+}
+footer .input input {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  text-align: center;
+  padding: 17px;
+  border-radius: 100px;
+  border: none;
+  color: #D4D4D4;
+  width: 250px;
+  background-color: #262626;
+}
+footer .input button {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  text-transform: capitalize;
+  color: #000000;
+  background-color: #FFD67E;
+  border: none;
+  padding: 16px 30px;
+  border-radius: 91.33px;
+}
+footer .foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Marcellus";
+  background: #FFFCF6;
+}
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 100px;
+  background: #171717;
+}
+main p {
+  color: #D6D3D1;
+}
+
+/*# sourceMappingURL=main.css.map */
